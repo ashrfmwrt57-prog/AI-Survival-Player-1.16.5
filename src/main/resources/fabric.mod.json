@@ -6,7 +6,8 @@
   "description": "Autonomous AI survival player",
   "environment": "*",
   "entrypoints": {
-    "main": ["com.aiplayer.AiPlayerMod"]
+    "main": ["com.aiplayer.AiPlayerMod"],
+    "client": ["com.aiplayer.AiPlayerClient"]
   },
   "depends": {
     "fabricloader": ">=0.11.0",
